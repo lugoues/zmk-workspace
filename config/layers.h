@@ -10,3 +10,4 @@
 #define L_YABAI 7
 #define L_SYSTEM 8
 #define L_APP_SHORTCUTS 9
+#define L_GAMING 10
