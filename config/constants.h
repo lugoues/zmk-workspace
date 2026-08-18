@@ -32,6 +32,7 @@
 #define ITSYCAL &kp MEH(N)
 #define ONEPASSWORD &kp MEH(O)
 #define MEDIAMATE &kp MEH(P)
+#define BROWSER &kp MEH(Q)
 
 #define Y_PRV_DISPLAY  &rb_y_a
 #define Y_NXT_DISPLAY  &rb_y_b
